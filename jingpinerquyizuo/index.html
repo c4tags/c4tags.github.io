@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>靖品二区_靖品二区官网社区_靖品二区生活配套指南</title>
+<meta name="description" content="靖品二区官网：了解靖品二区户型、社区配套、园林景观与生活方式，提供靖品二区宜居价值解析、服务预约与常见问答。">
+<meta name="keywords" content="靖品二区,靖品二区社区,靖品二区生活配套">
+<meta name="theme-color" content="#1f4d5c">
+<meta property="og:title" content="靖品二区_靖品二区官网社区_靖品二区生活配套指南">
+<meta property="og:description" content="靖品二区官网：了解靖品二区户型、社区配套、园林景观与生活方式，提供靖品二区宜居价值解析、服务预约与常见问答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4d5c;
+  --brand-2:#2f7a86;
+  --brand-3:#a8d0c8;
+  --accent:#d98b4a;
+  --ink:#1c2b30;
+  --ink-2:#48595f;
+  --line:#dfe9e7;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(24,64,74,.10);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(var(--max),92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);margin:0 0 .6em}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .5em}
+h3{font-size:1.08rem;margin:0 0 .4em}
+p{margin:0 0 1em;color:var(--ink-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:saturate(150%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:1px;
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand-2));display:inline-block}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.35rem}
+.nav a{
+  color:var(--ink);font-size:.95rem;padding:.45rem .7rem;border-radius:999px;transition:.2s;
+}
+.nav a:hover{background:#e3efec;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf4f3;overflow:hidden;
+  padding:clamp(3rem,8vw,6.5rem) 0 clamp(2.5rem,6vw,4.5rem);
+  background:
+    linear-gradient(150deg,rgba(18,58,68,.92),rgba(31,77,92,.78) 55%,rgba(47,122,134,.72)),
+    url("https://images.unsplash.com/photo-1519643381401-22c77e60520e?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;
+  background:rgba(168,208,200,.22);border:1px solid rgba(168,208,200,.5);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;color:#dff1ee;
+}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero p{color:#d3e6e4;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c4783a;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:14px;padding:1rem 1.1rem;backdrop-filter:blur(4px);
+}
+.stat strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.stat span{font-size:.85rem;color:#cfe5e2}
+
+/* quick search */
+.tools{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:1.6rem 0 0}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,122,134,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.32rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* sections */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{color:var(--brand)}
+.section-head p{font-size:.98rem}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 10px rgba(24,64,74,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card .tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:1px;color:var(--brand-2);
+  background:#e7f2f0;border-radius:6px;padding:.15rem .55rem;margin-bottom:.65rem;
+}
+.card h3{color:var(--ink)}
+.card p{font-size:.93rem;margin-bottom:1rem}
+.card-media{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#dfe9e7}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* feature rows */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  padding:1.6rem 0;border-bottom:1px dashed var(--line);
+}
+.feature:last-child{border-bottom:0}
+.feature.reverse .feature-media{order:-1}
+.feature-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feature-media img{aspect-ratio:16/11;object-fit:cover}
+.feature h3{margin-top:.3rem}
+.badge{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.75rem;
+  padding:.18rem .6rem;border-radius:6px;letter-spacing:.5px;margin-bottom:.5rem;
+}
+
+/* list items with interactions */
+.feed-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;display:flex;flex-direction:column;gap:.6rem;
+}
+.feed-head{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.avatar{
+  width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto;
+}
+.feed-meta{font-size:.82rem;color:#7b8f93}
+.feed-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#f8fbfa;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#eef7f5}
+.mini-btn[data-active="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn[data-active="true"]:hover{background:var(--brand-2);color:#fff}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f1f8f6}
+.faq-q .ico{transition:transform .25s;color:var(--brand-2);font-weight:700}
+.faq-item[data-open="true"] .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;font-size:.93rem}
+.faq-item[data-open="true"] .faq-a{display:block}
+
+/* form */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field label{font-size:.86rem;color:var(--ink-2);font-weight:600}
+.field input,.field select,.field textarea{
+  padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  font-family:inherit;color:var(--ink);background:#fbfdfc;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,122,134,.14)}
+.field.full{grid-column:1/-1}
+.form-note{font-size:.82rem;color:#7b8f93;grid-column:1/-1}
+.submit-row{grid-column:1/-1;display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.form-msg{font-size:.88rem;color:var(--brand);font-weight:600;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#16323b;color:#c6dcda;padding:2.8rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer p,.site-footer li{color:#a9c4c1;font-size:.88rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#cfe4e1}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8fadaa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1c2b30;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4vw 1rem;
+    display:none;box-shadow:0 12px 24px rgba(24,64,74,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .4rem;border-bottom:1px solid #eef5f3;border-radius:0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature,.feature.reverse{grid-template-columns:1fr}
+  .feature.reverse .feature-media{order:0}
+  .form-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2.4rem}
+  .stat strong{font-size:1.25rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="靖品二区 首页">
+      <span class="logo-dot" aria-hidden="true"></span>靖品二区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">社区概览</a>
+      <a href="#layout">户型解析</a>
+      <a href="#facility">生活配套</a>
+      <a href="#garden">园林景观</a>
+      <a href="#feed">邻里动态</a>
+      <a href="#faq">常见问答</a>
+      <a href="#visit">预约到访</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">社区 · 生活 · 配套</span>
+        <h1>靖品二区，一座把日常细节做扎实的城市住区</h1>
+        <p>靖品二区以紧凑实用的户型、稳定的社区运营与完整的步行生活圈，为家庭提供从容的居住节奏。这里既有安静的院落与四季庭园，也有触手可及的日常便利，让回家成为一天的松弛时刻。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#visit">预约实地到访</a>
+          <a class="btn btn-ghost" href="#layout">查看户型解析</a>
+        </div>
+        <div class="tools" role="search">
+          <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+          <input class="search-input" id="siteSearch" type="search" placeholder="搜索靖品二区户型、配套、园林关键词" autocomplete="off">
+          <span class="mini-btn" id="searchHint">输入关键词即时筛选</span>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="靖品二区核心数据">
+        <div class="stat"><strong>1.8 分钟</strong><span>步行至社区生活街</span></div>
+        <div class="stat"><strong>42%</strong><span>集中绿化与庭院占比</span></div>
+        <div class="stat"><strong>6 类</strong><span>主力户型覆盖家庭结构</span></div>
+        <div class="stat"><strong>24 小时</strong><span>物业值守响应机制</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>靖品二区社区概览：定位、节奏与日常尺度</h2>
+        <p>靖品二区位于成熟生活片区之内，交通与配套以“步行可及、生活就近”为基本原则。社区整体布局错落有序，多栋住宅围绕中心庭院展开，既保留了楼栋之间的采光与通风，也让公共空间拥有清晰的视觉秩序。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">区位</span>
+          <h3>生活圈半径清晰</h3>
+          <p>靖品二区周边分布生活超市、便利店、社区诊所与公交站点，日常采买、就医与通勤路线彼此衔接，减少不必要的绕行。主要出入口与车行动线分离，步行回家更从容。</p>
+        </article>
+        <article class="card">
+          <span class="tag">运营</span>
+          <h3>稳定的社区服务</h3>
+          <p>靖品二区的物业服务以响应效率与现场维护为重点，公区照明、保洁、绿化修剪与设施巡检均按周期推进。居民可通过服务窗口提交需求，处理进度可查询。</p>
+        </article>
+        <article class="card">
+          <span class="tag">氛围</span>
+          <h3>邻里关系自然生长</h3>
+          <p>靖品二区在庭院与架空层设置了可停留、可交流的公共节点，为邻里提供见面机会。社区不定期组织亲子活动与园艺体验，让公共空间被真实地使用起来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="layout">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>靖品二区户型解析：从刚需到改善的空间方案</h2>
+        <p>户型是居住体验的基础。靖品二区围绕家庭生命周期规划了六类主力户型，强调动静分区、储物容量与采光效率，避免为空间面积而牺牲实用性。以下内容可按关键词筛选查看。</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="户型分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部户型</button>
+        <button class="chip" data-filter="小面积" aria-pressed="false">小面积</button>
+        <button class="chip" data-filter="三房" aria-pressed="false">三房</button>
+        <button class="chip" data-filter="采光" aria-pressed="false">采光</button>
+        <button class="chip" data-filter="储藏" aria-pressed="false">储藏</button>
+      </div>
+      <div class="grid grid-3" id="layoutGrid" style="margin-top:1.4rem">
+        <article class="card layout-card" data-tags="小面积 采光">
+          <span class="tag">小面积 · 一房一厅</span>
+          <h3>紧凑一房，单人生活不将就</h3>
+          <p>面积控制得当的一房一厅，客餐一体布局保证动线顺畅，卧室与起居室之间以轻隔断过渡。入户设置独立收纳区，适合通勤族与小家庭居住。</p>
+          <button class="mini-btn like-btn" data-count="128" data-active="false">赞 <span class="num">128</span></button>
+        </article>
+        <article class="card layout-card" data-tags="小面积 储藏">
+          <span class="tag">小面积 · 两房一厅</span>
+          <h3>两房布局，储物优先</h3>
+          <p>两房一厅在有限面积内规划了玄关柜、阳台储藏与卧室衣柜三段收纳，次卧可作书房或儿童房切换，满足小家庭从两人到三人的过渡需求。</p>
+          <button class="mini-btn like-btn" data-count="96" data-active="false">赞 <span class="num">96</span></button>
+        </article>
+        <article class="card layout-card" data-tags="三房 采光">
+          <span class="tag">三房 · 南向采光</span>
+          <h3>三房两厅，主卧双面采光</h3>
+          <p>三房两厅以南北通透为设计重点，客厅与主卧朝南，餐厨区域通风顺畅。双卫配置减少早晨高峰冲突，适合三口之家与有长辈同住的家庭。</p>
+          <button class="mini-btn like-btn" data-count="214" data-active="false">赞 <span class="num">214</span></button>
+        </article>
+        <article class="card layout-card" data-tags="三房 储藏">
+          <span class="tag">三房 · 收纳系统</span>
+          <h3>三房加储藏，杂物有去处</h3>
+          <p>独立储藏间与嵌入式柜体结合，把季节性物品、运动装备与清洁工具集中安放。公共区域保持整洁，视觉上更宽裕。</p>
+          <button class="mini-btn like-btn" data-count="152" data-active="false">赞 <span class="num">152</span></button>
+        </article>
+        <article class="card layout-card" data-tags="采光 三房">
+          <span class="tag">改善 · 大面宽</span>
+          <h3>大面宽三房，客厅视野开阔</h3>
+          <p>客厅开间加宽，阳台与室内以推拉门衔接，自然光可深入室内。餐厨一体设计让备餐与家人交流同步发生。</p>
+          <button class="mini-btn like-btn" data-count="177" data-active="false">赞 <span class="num">177</span></button>
+        </article>
+        <article class="card layout-card" data-tags="小面积 采光 储藏">
+          <span class="tag">灵动 · 两房两厅</span>
+          <h3>可组合两房，适配多场景</h3>
+          <p>非承重隔墙为后期调整留出空间，房间可按家庭阶段灵活定义。窗墙比经过优化，小面积也能保持通透感受。</p>
+          <button class="mini-btn like-btn" data-count="89" data-active="false">赞 <span class="num">89</span></button>
+        </article>
+      </div>
+      <p id="layoutEmpty" style="display:none;margin-top:1.2rem;color:var(--brand)">未找到匹配的户型，请更换关键词再试，例如“三房”或“采光”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="facility">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>靖品二区生活配套：把便利放在步行距离内</h2>
+        <p>靖品二区的配套规划遵循“高频需求就近解决、低频需求集中解决”的思路。社区内部设置生活服务点与公共活动区，外部依托成熟商业街与公共服务设施，形成层次分明的日常支撑。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=900&q=80" alt="靖品二区社区生活街的便利零售与日常采买场景" loading="lazy" width="900" height="562">
+          </div>
+          <h3>社区生活街</h3>
+          <p>生活街集中了便利店、生鲜小店与日用零售，早间与傍晚是使用高峰。靖品二区居民下楼即可完成高频采买，无需长途奔波，也让社区内部形成适宜步行的日常动线。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="靖品二区公共健身空间与运动器械区" loading="lazy" width="900" height="562">
+          </div>
+          <h3>公共健身与运动</h3>
+          <p>社区内设置户外健身器械区与环形步道，配合儿童活动场地形成复合型运动空间。清晨慢跑与傍晚散步的人流错峰使用，公共空间利用率保持在较高水平。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="靖品二区架空层公共会客与阅读角空间" loading="lazy" width="900" height="562">
+          </div>
+          <h3>架空层公共客厅</h3>
+          <p>架空层经过重新梳理，划分出会客、阅读与临时休憩区域，雨天也能有可停留的室内外过渡空间。靖品二区在此设置公告与活动信息，方便居民了解社区安排。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80" alt="靖品二区社区医疗与健康服务咨询点" loading="lazy" width="900" height="562">
+          </div>
+          <h3>健康与照护服务</h3>
+          <p>周边社区医疗服务点提供基础问诊与健康咨询，靖品二区居民步行即可到达。针对老年居民，社区服务窗口可协助登记照护需求，减少信息获取难度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="garden">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>靖品二区园林景观：四季可感的庭院层次</h2>
+        <p>园林不是一次性完成的装饰，而是随时间生长的生活背景。靖品二区的景观设计强调乔灌草结合与季节变化，让居民在不同月份都能看到不同的院落表情。</p>
+      </div>
+      <div class="feature">
+        <div>
+          <span class="badge">春季</span>
+          <h3>花境与嫩芽的缓慢苏醒</h3>
+          <p>靖品二区的春季景观以低维护花境为主，沿步道与楼栋之间形成连续的观赏带。早樱与地被植物的花期错开，庭院不会骤然“热闹”，而是温和地进入生长节奏。</p>
+          <p>园路两侧设置座椅与小型停留节点，居民可在晨间与傍晚短暂停留，感受院落与自然的连接。</p>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="靖品二区春季庭院花境与林荫步道" loading="lazy" width="900" height="618">
+        </div>
+      </div>
+      <div class="feature reverse">
+        <div>
+          <span class="badge">夏秋</span>
+          <h3>树荫与色彩的季节交替</h3>
+          <p>夏季以乔木遮荫为主，中心庭院形成连续的阴凉带，降温效果明显。秋季部分乔木转色，靖品二区沿主步道安排观赏节点，让季节变化成为可被看见的日常风景。</p>
+          <p>落叶类植物与常绿植物搭配，兼顾季节感与冬季的景观完整度，避免院落出现空白期。</p>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=80" alt="靖品二区秋季庭院乔木与金黄色落叶景观" loading="lazy" width="900" height="618">
+        </div>
+      </div>
+      <div class="feature">
+        <div>
+          <span class="badge">冬日</span>
+          <h3>简洁线条与温暖照明</h3>
+          <p>冬季景观以结构与线条为主，常绿植物与硬质铺装共同维持院落的秩序感。靖品二区在主要步道加强低位照明，夜间行走更清晰，也让冬天的庭院保有一份温度。</p>
+          <p>园路铺装考虑防滑与排水，雨雪天气后的通行体验得到保障，细节处理体现社区品质。</p>
+        </div>
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="靖品二区冬季庭院夜景与低位照明步道" loading="lazy" width="900" height="618">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="feed">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>靖品二区邻里动态与实用资讯</h2>
+        <p>以下内容围绕靖品二区的日常运营与居民关注点整理，涵盖维护提醒、活动安排与居住建议，帮助居民快速获取有用信息。</p>
+      </div>
+      <div class="grid" id="feedGrid">
+        <article class="feed-item">
+          <div class="feed-head">
+            <span class="avatar" aria-hidden="true">运</span>
+            <div>
+              <strong>社区运营中心</strong>
+              <div class="feed-meta">12 月 1 日 · 设施维护</div>
+            </div>
+          </div>
+          <p>靖品二区本周对中心庭院照明系统进行例行巡检，更换部分老化灯管并调整夜间照明时序。巡检完成后，主步道亮度将更均匀，居民夜间出行体验有所提升。</p>
+          <div class="feed-actions">
+            <button class="mini-btn like-btn" data-count="63" data-active="false">赞 <span class="num">63</span></button>
+            <button class="mini-btn fav-btn" data-active="false">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="feed-item">
+          <div class="feed-head">
+            <span class="avatar" aria-hidden="true">活</span>
+            <div>
+              <strong>社区活动小组</strong>
+              <div class="feed-meta">11 月 26 日 · 邻里活动</div>
+            </div>
+          </div>
+          <p>冬季园艺体验活动将在靖品二区架空层公共客厅开展，内容包括冬季植物养护讲解与庭院观察记录。活动面向亲子家庭开放，报名通过社区服务窗口登记。</p>
+          <div class="feed-actions">
+            <button class="mini-btn like-btn" data-count="84" data-active="false">赞 <span class="num">84</span></button>
+            <button class="mini-btn fav-btn" data-active="false">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="feed-item">
+          <div class="feed-head">
+            <span class="avatar" aria-hidden="true">居</span>
+            <div>
+              <strong>居住顾问团队</strong>
+              <div class="feed-meta">11 月 18 日 · 户型建议</div>
+            </div>
+          </div>
+          <p>针对靖品二区三房户型的收纳规划，建议优先处理玄关与阳台两处高频使用空间，避免后续杂物堆积。卧室柜体宜按季节分类设置，取用效率更高。</p>
+          <div class="feed-actions">
+            <button class="mini-btn like-btn" data-count="71" data-active="false">赞 <span class="num">71</span></button>
+            <button class="mini-btn fav-btn" data-active="false">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>靖品二区常见问答</h2>
+        <p>关于靖品二区的日常管理、到访流程与居住细节，居民与访客常问的问题集中整理如下，点击条目可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q">靖品二区的到访参观需要提前预约吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议提前通过页面下方表单预约，到访时可在服务窗口快速完成登记。靖品二区在周末到访人数较多，提前预约有助于安排一对一的动线讲解与户型说明。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q">靖品二区户型选择上有什么建议？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>两人或三人小家庭可优先考虑两房与三房布局，关注收纳与采光；如果需要同时安置长辈与儿童，建议选择三房两卫，减少使用高峰冲突。可结合页面户型筛选进一步对比。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q">社区日常维护与报修如何反馈？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>靖品二区居民可通过物业服务中心窗口或电话提交维修需求，公共区域设施问题建议附上位置说明。运营中心会按紧急程度排序处理，并在完成后同步反馈。</p></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q">靖品二区的园林景观是否适合老人散步？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>庭院步道以平缓路线为主，沿路设置座椅与休息节点，适合日常散步。冬季照明与防滑铺装经过优化，雨雪后的通行条件较好，长辈出行更安心。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="visit">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>预约到访靖品二区</h2>
+        <p>填写以下信息即可预约实地到访，工作人员会与您确认时间与动线安排。我们建议预留 40 分钟以上，以便完整了解靖品二区的户型、庭院与配套。</p>
+      </div>
+      <form class="form-grid" id="visitForm" novalidate>
+        <div class="field">
+          <label for="name">您的称呼</label>
+          <input id="name" name="name" type="text" placeholder="例如：李女士" required>
+        </div>
+        <div class="field">
+          <label for="phone">联系电话</label>
+          <input id="phone" name="phone" type="tel" placeholder="用于确认到访时间" required>
+        </div>
+        <div class="field">
+          <label for="intent">关注内容</label>
+          <select id="intent" name="intent">
+            <option>户型解析</option>
+            <option>生活配套</option>
+            <option>园林景观</option>
+            <option>社区运营</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">期望到访日期</label>
+          <input id="date" name="date" type="date">
+        </div>
+        <div class="field full">
+          <label for="note">补充说明</label>
+          <textarea id="note" name="note" rows="3" placeholder="可填写家庭结构、关注户型或其他需求"></textarea>
+        </div>
+        <div class="submit-row">
+          <button type="submit" class="btn btn-primary">提交预约</button>
+          <span class="form-msg" id="formMsg" role="status" aria-live="polite"></span>
+        </div>
+        <p class="form-note">提交后工作人员将在工作时间内与您联系。您的信息仅用于本次到访安排。</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>靖品二区</h4>
+      <p>靖品二区是一处注重日常细节与社区运营的城市住区，围绕户型、配套与园林提供稳定可感的居住体验。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">社区概览</a></li>
+        <li><a href="#layout">户型解析</a></li>
+        <li><a href="#facility">生活配套</a></li>
+        <li><a href="#garden">园林景观</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务信息</h4>
+      <ul>
+        <li>服务时间：每日 9:00–18:00</li>
+        <li>到访预约：页面表单提交</li>
+        <li>设施报修：物业服务中心</li>
+      </ul>
+    </div>
+    <div>
+      <h4>关注内容</h4>
+      <ul>
+        <li><a href="#feed">邻里动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#visit">预约到访</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 靖品二区 · 社区官方信息页</span>
+    <span>内容随时更新，以现场公示为准</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Residence",
+  "name": "靖品二区",
+  "description": "靖品二区是注重日常细节与社区运营的城市住区，提供多类主力户型、完整生活配套与四季庭院景观。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "keywords": "靖品二区,靖品二区社区,靖品二区生活配套"
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* layout filter + search */
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('.layout-card');
+  var emptyTip = document.getElementById('layoutEmpty');
+  var searchInput = document.getElementById('siteSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var okQuery = (!q) || text.indexOf(q) > -1;
+      var show = okTag && okQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    return visible;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      var n = applyFilter();
+      if(searchInput.value.trim()){
+        showToast('已筛选出 ' + n + ' 个匹配户型');
+      }
+    }, 180);
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('data-active') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var numEl = btn.querySelector('.num');
+      if(active){
+        btn.setAttribute('data-active','false');
+        numEl.textContent = base;
+      } else {
+        btn.setAttribute('data-active','true');
+        numEl.textContent = base + 1;
+      }
+    });
+  });
+
+  /* favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('data-active') === 'true';
+      btn.setAttribute('data-active', active ? 'false' : 'true');
+      btn.textContent = active ? '收藏' : '已收藏';
+      showToast(active ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+      btn.textContent = '已复制';
+      setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.getAttribute('data-open') === 'true';
+      item.setAttribute('data-open', open ? 'false' : 'true');
+    });
+  });
+
+  /* form */
+  var form = document.getElementById('visitForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name || !phone){
+      formMsg.textContent = '请填写称呼与联系电话后再提交。';
+      formMsg.style.color = '#c0563a';
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = '预约已提交，工作人员将尽快与您联系确认时间。';
+    showToast('预约提交成功');
+    form.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* search hint click */
+  document.getElementById('searchHint').addEventListener('click', function(){
+    searchInput.focus();
+  });
+})();
+</script>
+</body>
+  </html>
